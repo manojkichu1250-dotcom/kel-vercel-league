@@ -24,6 +24,8 @@ This is the multi-season, Vercel-ready league site.
 4. Redeploy the project.
 5. When opened on the Vercel URL, the data badge changes to `BLOB` after sync.
 
+The app loads the selected season from Vercel Blob before drawing the league page. Existing seasons stay in the connected Blob store when you redeploy this version; browser storage is only a local cache.
+
 ## Important
 
 Do not use KV for this version. It uses Vercel Blob and needs `@vercel/blob` plus the `BLOB_READ_WRITE_TOKEN` environment variable.
